@@ -12,3 +12,4 @@ sitemap.xml
 test/*
 .DS_Store
 vendor
+composer.lock
